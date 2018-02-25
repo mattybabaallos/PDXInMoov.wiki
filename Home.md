@@ -1,1 +1,1 @@
-Welcome to the ECE478InMoov wiki!
+Welcome to the PDXInMoov wiki!
